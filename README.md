@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/galaxyship_icon.svg" width="160" alt="GalaxyShip OS Logo">
-</p>
+
 
 <h1 align="center">GalaxyShip OS</h1>
 <p align="center">
